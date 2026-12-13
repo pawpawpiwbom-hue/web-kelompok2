@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-hidden="true">
+    <rect width="360" height="300" rx="26" fill="#d7e3d7"/>
+    <circle cx="180" cy="120" r="62" fill="#557a67"/>
+    <path d="M70 300c10-77 48-112 110-112s100 35 110 112" fill="#24483f"/>
+    <circle cx="180" cy="120" r="44" fill="none" stroke="#fff8ed" stroke-width="3" opacity=".8"/>
+    <text x="180" y="134" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff8ed">AN</text>
+    </svg>
