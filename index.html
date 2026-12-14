@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lingkar Forum 2026 — International Forum</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span class="brand-title" data-i18n="brandName">LINGKAR FORUM 2026</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#info-seminar" data-i18n="navInfo">Informasi</a></li>
+          <li><a href="#pembicara" data-i18n="navSpeakers">Pembicara</a></li>
+          <li><a href="#pendaftaran" data-i18n="navRegister">Pendaftaran</a></li>
+          <li><a href="#kontak" data-i18n="navContact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-labelledby="lang-group-label">
+        <label id="lang-group-label" class="sr-only" for="language-select" data-i18n="langLabel">Bahasa:</label>
+        <select id="language-select" class="language-select" aria-label="Pilih bahasa">
+          <option value="id">🇮🇩 Indonesia</option>
+          <option value="ko">🇰🇷 한국어</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ar">🇸🇦 العربية</option>
+          <option value="zh">🇨🇳 中文</option>
+          <option value="ru">🇷🇺 Русский</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero & Informasi Utama Seminar -->
+    <section id="info-seminar" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="hero-badge" data-i18n="heroBadge">FORUM INTERNASIONAL TEKNOLOGI &amp; DESAIN INKLUSIF</p>
+        <h1 id="hero-heading" data-i18n="heroTitle">Membangun Masa Depan Digital yang Inklusif dan Berpusat pada Manusia</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Temukan gagasan baru tentang kecerdasan artifisial, aksesibilitas, dan inovasi digital untuk semua.</p>
+        <a href="#pendaftaran" class="btn-primary" data-i18n="heroCta">Daftar Sekarang</a>
+
+        <div class="meta-grid">
+          <article class="meta-card">
+            <h2 data-i18n="metaDateLabel">Tanggal Pelaksanaan</h2>
+            <p id="formatted-date">Sabtu, 19 Desember 2026</p>
+          </article>
+          <article class="meta-card">
+            <h2 data-i18n="metaLocationLabel">Lokasi Acara</h2>
+            <p data-i18n="metaLocationValue">Auditorium Utama dan siaran daring (hybrid)</p>
+          </article>
+          <article class="meta-card">
+            <h2 data-i18n="metaFeeLabel">Biaya Pendaftaran</h2>
+            <p id="formatted-fee">Rp 150.000</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Pembicara -->
+    <section id="pembicara" class="section-block" aria-labelledby="speakers-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="speakers-heading" data-i18n="speakersHeading">Pembicara Utama</h2>
+          <p data-i18n="speakersSubheading">Para akademisi dan praktisi industri yang berbagi wawasan terkini.</p>
+        </header>
+
+        <div class="speakers-grid">
+          <article class="speaker-card">
+            <img src="assets/speaker-1.svg" srcset="assets/speaker-1.svg 1x, assets/speaker-1.svg 2x" alt="Foto profil Dr. Ratna Sari, M.Kom., Pakar Interaksi Manusia dan Komputer" data-i18n-alt="sp1Alt" width="120" height="120">
+            <div class="speaker-body">
+              <h3 data-i18n="sp1Name">Dr. Ratna Sari, M.Kom.</h3>
+              <p class="speaker-role" data-i18n="sp1Role">Pakar Interaksi Manusia &amp; Komputer</p>
+              <p class="speaker-topic" data-i18n="sp1Topic">Topik: Standar WCAG 2.1 dan Desain Antarmuka Inklusif</p>
+            </div>
+          </article>
+
+          <article class="speaker-card">
+            <img src="assets/speaker-2.svg" srcset="assets/speaker-2.svg 1x, assets/speaker-2.svg 2x" alt="Foto profil Ir. Andi Nugroho, Ph.D., Peneliti Utama Kecerdasan Artifisial" data-i18n-alt="sp2Alt" width="120" height="120">
+            <div class="speaker-body">
+              <h3 data-i18n="sp2Name">Ir. Andi Nugroho, Ph.D.</h3>
+              <p class="speaker-role" data-i18n="sp2Role">Peneliti Utama Kecerdasan Artifisial</p>
+              <p class="speaker-topic" data-i18n="sp2Topic">Topik: Pemanfaatan AI Generatif dalam Transformasi Layanan Publik</p>
+            </div>
+          </article>
+
+          <article class="speaker-card">
+            <img src="assets/speaker-3.svg" srcset="assets/speaker-3.svg 1x, assets/speaker-3.svg 2x" alt="Foto profil Budi Wirawan, S.T., M.T., Arsitek Perangkat Lunak" data-i18n-alt="sp3Alt" width="120" height="120">
+            <div class="speaker-body">
+              <h3 data-i18n="sp3Name">Budi Wirawan, S.T., M.T.</h3>
+              <p class="speaker-role" data-i18n="sp3Role">Arsitek Perangkat Lunak &amp; Aksesibilitas Web</p>
+              <p class="speaker-topic" data-i18n="sp3Topic">Topik: Arsitektur Web Mobile-First dan Internasionalisasi Skala Besar</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir Pendaftaran -->
+    <section id="pendaftaran" class="section-block section-alt" aria-labelledby="reg-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="reg-heading" data-i18n="regHeading">Formulir Pendaftaran Peserta</h2>
+          <p data-i18n="regSubheading">Lengkapi data diri Anda dengan benar. Semua kolom wajib diisi.</p>
+        </header>
+
+        <div id="form-status" class="status-banner" role="status" aria-live="polite"></div>
+
+        <form id="registration-form" class="reg-form" novalidate>
+          <div class="form-group">
+            <label for="fullName" data-i18n="labelFullName">Nama Lengkap</label>
+            <p id="hint-fullName" class="field-hint" data-i18n="hintFullName">Masukkan nama lengkap beserta gelar jika ada.</p>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="hint-fullName err-fullName" required>
+            <p id="err-fullName" class="error-text" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-i18n="labelEmail">Alamat Email</label>
+            <p id="hint-email" class="field-hint" data-i18n="hintEmail">Contoh: nama@domain.ac.id</p>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="hint-email err-email" required>
+            <p id="err-email" class="error-text" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="phone" data-i18n="labelPhone">Nomor Ponsel (WhatsApp)</label>
+            <p id="hint-phone" class="field-hint" data-i18n="hintPhone">Gunakan format angka, contoh: 081234567890</p>
+            <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" aria-describedby="hint-phone err-phone" required>
+            <p id="err-phone" class="error-text" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="institution" data-i18n="labelInstitution">Asal Instansi / Universitas</label>
+            <input type="text" id="institution" name="institution" autocomplete="organization" aria-describedby="err-institution" required>
+            <p id="err-institution" class="error-text" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="session" data-i18n="labelSession">Pilihan Sesi Seminar</label>
+            <select id="session" name="session" aria-describedby="err-session" required>
+              <option value="" data-i18n="optSelectSession">-- Pilih sesi yang diikuti --</option>
+              <option value="pagi" data-i18n="optSession1">Sesi Pagi: Keynote &amp; Panel AI Inklusif (08.30 - 12.00 WITA)</option>
+              <option value="siang" data-i18n="optSession2">Sesi Siang: Workshop Aksesibilitas Web WCAG 2.1 (13.00 - 16.00 WITA)</option>
+              <option value="lengkap" data-i18n="optSession3">Sesi Lengkap: Seluruh Rangkaian Acara (08.30 - 16.00 WITA)</option>
+            </select>
+            <p id="err-session" class="error-text" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn-primary btn-submit" data-i18n="btnSubmit">Kirim Pendaftaran</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h2 data-i18n="footerTitle">Panitia Seminar Nasional TIK 2026</h2>
+        <p data-i18n="footerAddress">Gedung Teknik Informatika Lt. 2, Jl. Brigjen H. Hasan Basri, Banjarmasin</p>
+        <p data-i18n="footerEmail">Email: committee@lingkarforum.example</p>
+        <p data-i18n="footerPhone">Telepon / WhatsApp: +62 511 3304567</p>
+      </div>
+      <p class="copyright" data-i18n="footerCopy">&copy; 2026 Kelompok 3 - Tugas 2 IMK. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
